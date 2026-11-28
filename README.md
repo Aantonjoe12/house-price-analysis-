@@ -85,7 +85,7 @@ These metrics together give a balanced view of model performance:
 The results show clear differences in model performance:
 - Linear models provided a good baseline but struggled with non‑linear relationships.
 - Tree‑based models, particularly Random Forest, achieved the best predictive accuracy.
-- Distance to the nearest MRT station and number of convenience stores were among the most influential features.
+- Distance to the nearest MRT station was one of the most influential features.
 
 | Model             | R^2   | 
 |-------------------|-------|
